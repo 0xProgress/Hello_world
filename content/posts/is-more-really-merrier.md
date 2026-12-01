@@ -1,6 +1,6 @@
 ---
 title: "The More, The Merrier (Until You Have to Review More Than Forty Files)"
-date: "2026-12-1"
+date: "2026-12-01"
 description: "Why the classic saying breaks down without context, and how Go's context.Context explains the hidden cost of 'more.'"
 tags:
   - go
