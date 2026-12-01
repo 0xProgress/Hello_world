@@ -10,7 +10,7 @@ draft: false
 unlisted: false
 ---
 
-# The Beginning
+## The Beginning
 
 People love throwing around the phrase "the more, the merrier." For a hangout or a party, sure. More people usually means better energy. More snacks, more laughs, more of the good stuff. But outside of casual get-togethers, I don't think that saying holds up on its own. Without context, "more" isn't merrier. It's just heavier. It's a backpack that keeps getting stuffed until you're the one who has to carry it.
 
@@ -18,7 +18,7 @@ I was reminded of this recently while reviewing pull requests. When a PR touches
 
 I have also been the person who let a branch grow too large. It usually wasn't laziness. It was momentum, or anxiety, or not wanting to ask for help, or telling myself I would split it up later and then never finding the right moment. A big PR is not a moral failure. It is a signal. Sometimes it means the author needs context, a second pair of eyes, or permission to stop and make the change smaller.
 
-# Modeling the Idiom in Go
+## Modeling the Idiom in Go
 
 If "the more, the merrier" were a function in Go, the naive version assumes that passing more items into a variadic slice automatically produces a better result, with zero awareness of limits, deadlines, or how tired the person on the other end might be:
 
@@ -64,11 +64,11 @@ func theMoreTheMerrierWithContext(ctx context.Context, inputs ...string) (string
 
 The beautiful thing about `ctx` is that it's not a punishment. It's permission. It's the difference between "you must finish all of this" and "do what you can, and it's okay to stop when the clock says so." That's a much kinder contract than the naive one, for services and for people.
 
-# Context Is a Required Parameter
+## Context Is a Required Parameter
 
 Whether I'm writing backend code or deciding how much to take on in a day, the rule is the same: scale without context breaks things. A party without a guest limit becomes a fire hazard. A sprint without a scope becomes a slog. A review without a size limit becomes a small act of endurance.
 
-# My Take on the matter
+## My Take on the matter
 
 So I'm tweaking the saying. "The more, the merrier" is fine as a casual vibe. It's a way to invite people in, to say yes more often, to be generous with your time and your table. But in real life, just like in Go, `context.Context` shouldn't be optional. It needs to be the very first parameter, the thing you reach for before you reach for "more."
 
